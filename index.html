@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[ชื่อธุรกิจ] - [ประเภทธุรกิจ]</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- ฟอนต์ภาษาไทย (Prompt) -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 1. Header & Navigation -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <img src="images/logo.png" alt="โลโก้ [ชื่อธุรกิจ]">
+                <span>[ชื่อธุรกิจ]</span>
+            </a>
+
+            <!-- ปุ่ม Hamburger สำหรับมือถือ -->
+            <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" id="navMenu">
+                <ul class="nav-list">
+                    <li>
+                        <a href="#home" class="nav-link active">
+                            <img src="images/icon-home.png" alt="หน้าแรก" class="nav-icon"> หน้าแรก
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#features" class="nav-link">
+                            <img src="images/icon-features.png" alt="จุดเด่น" class="nav-icon"> จุดเด่นของเรา
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#products" class="nav-link">
+                            <img src="images/icon-products.png" alt="สินค้า" class="nav-icon"> สินค้า/บริการ
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#promotion" class="nav-link">
+                            <img src="images/icon-promotion.png" alt="โปรโมชั่น" class="nav-icon"> โปรโมชั่น
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="nav-link">
+                            <img src="images/icon-contact.png" alt="ติดต่อเรา" class="nav-icon"> ติดต่อเรา
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="hero" style="background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('images/banner.jpg');">
+        <div class="container hero-content">
+            <span class="badge">[ประเภทธุรกิจ] สำหรับ [กลุ่มเป้าหมาย]</span>
+            <h1>ยกระดับประสบการณ์ของคุณด้วย [ชื่อธุรกิจ]</h1>
+            <p>ตอบโจทย์ทุกความต้องการของ [กลุ่มเป้าหมาย] โดดเด่นด้วย [จุดเด่น] พร้อมให้บริการอย่างมืออาชีพ</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">ดูสินค้าและบริการ</a>
+                <a href="#promotion" class="btn btn-outline">รับโปรโมชั่นพิเศษ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Features Section -->
+    <section id="features" class="section features">
+        <div class="container">
+            <div class="section-header">
+                <h2>ทำไมต้องเลือก [ชื่อธุรกิจ]</h2>
+                <p>เหตุผลที่ [กลุ่มเป้าหมาย] ไว้วางใจและเลือกใช้บริการของเรา</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-box">
+                        <img src="images/icon-features.png" alt="จุดเด่นที่ 1">
+                    </div>
+                    <h3>[จุดเด่นหลักข้อที่ 1]</h3>
+                    <p>รายละเอียดอธิบายจุดเด่นที่ 1 ที่ช่วยแก้ปัญหาและสร้างความพึงพอใจให้แก่ [กลุ่มเป้าหมาย]</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-box">
+                        <img src="images/icon-products.png" alt="จุดเด่นที่ 2">
+                    </div>
+                    <h3>[จุดเด่นหลักข้อที่ 2]</h3>
+                    <p>คัดสรรคุณภาพมาตรฐานระดับสากล ใส่ใจในทุกขั้นตอน เพื่อผลลัพธ์ที่ดีที่สุดสำหรับคุณ</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-box">
+                        <img src="images/icon-contact.png" alt="จุดเด่นที่ 3">
+                    </div>
+                    <h3>[จุดเด่นหลักข้อที่ 3]</h3>
+                    <p>บริการให้คำปรึกษาและดูแลหลังการขายอย่างใกล้ชิด รวดเร็ว ทันใจ พร้อมดูแลคุณเสมอ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Products Section -->
+    <section id="products" class="section products bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>สินค้าและบริการแนะนำ</h2>
+                <p>รายการยอดนิยมที่คัดสรรมาเพื่อ [กลุ่มเป้าหมาย] โดยเฉพาะ</p>
+            </div>
+            <div class="products-grid">
+                <!-- สินค้าชิ้นที่ 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="images/product-01.jpg" alt="[ชื่อสินค้า/บริการ 01]">
+                    </div>
+                    <div class="product-info">
+                        <h3>[ชื่อสินค้า/บริการ รุ่นที่ 1]</h3>
+                        <p class="product-desc">คำอธิบายรายละเอียดจุดเด่นของสินค้าชิ้นที่ 1 สเปก หรือสิ่งที่ลูกค้าจะได้รับอย่างครบถ้วน</p>
+                        <div class="product-footer">
+                            <span class="price">฿1,290</span>
+                            <button class="btn btn-primary btn-order" data-product="[ชื่อสินค้า/บริการ รุ่นที่ 1]" data-price="1,290">สนใจสั่งซื้อ</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- สินค้าชิ้นที่ 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="images/product-02.jpg" alt="[ชื่อสินค้า/บริการ 02]">
+                    </div>
+                    <div class="product-info">
+                        <h3>[ชื่อสินค้า/บริการ รุ่นที่ 2]</h3>
+                        <p class="product-desc">คำอธิบายรายละเอียดจุดเด่นของสินค้าชิ้นที่ 2 เหมาะสำหรับ [กลุ่มเป้าหมาย] ที่ต้องการความคุ้มค่าสูงสุด</p>
+                        <div class="product-footer">
+                            <span class="price">฿2,490</span>
+                            <button class="btn btn-primary btn-order" data-product="[ชื่อสินค้า/บริการ รุ่นที่ 2]" data-price="2,490">สนใจสั่งซื้อ</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Promotion Section -->
+    <section id="promotion" class="section promotion">
+        <div class="container">
+            <div class="promo-box">
+                <div class="promo-image">
+                    <img src="images/promotion.png" alt="โปรโมชั่นพิเศษ [ชื่อธุรกิจ]">
+                </div>
+                <div class="promo-content">
+                    <span class="promo-tag">ข้อเสนอสุดพิเศษ</span>
+                    <h2>โปรโมชั่นต้อนรับลูกค้าใหม่ ลดทันที 20%!</h2>
+                    <p>สำหรับ [กลุ่มเป้าหมาย] ที่สั่งซื้อหรือจองบริการภายในเดือนนี้ รับส่วนลดพิเศษพร้อมของแถมอีกมากมาย</p>
+                    <div class="promo-code-box">
+                        <span>รหัสส่วนลด:</span>
+                        <strong id="promoCode">WELCOME20</strong>
+                        <button class="btn-copy" id="copyPromoBtn">คัดลอกโค้ด</button>
+                    </div>
+                    <a href="#contact" class="btn btn-accent">รับสิทธิ์โปรโมชั่นเลย</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Footer & Contact -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo footer-logo">
+                    <img src="images/logo.png" alt="โลโก้ [ชื่อธุรกิจ]">
+                    <span>[ชื่อธุรกิจ]</span>
+                </div>
+                <p>[ประเภทธุรกิจ] ที่มุ่งเน้น [จุดเด่น] เพื่อมอบสิ่งที่ดีที่สุดให้กับ [กลุ่มเป้าหมาย]</p>
+            </div>
+            <div class="footer-links">
+                <h4>เมนูลัด</h4>
+                <ul>
+                    <li><a href="#home">หน้าแรก</a></li>
+                    <li><a href="#features">จุดเด่นของเรา</a></li>
+                    <li><a href="#products">สินค้า/บริการ</a></li>
+                    <li><a href="#promotion">โปรโมชั่น</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>ติดต่อเรา</h4>
+                <p><img src="images/icon-contact.png" alt="โทร" class="inline-icon"> โทร: 02-XXX-XXXX, 08X-XXX-XXXX</p>
+                <p><img src="images/icon-home.png" alt="ที่อยู่" class="inline-icon"> ที่อยู่: [ระบุที่อยู่ร้านค้า/บริษัทของคุณ]</p>
+                <p>Line ID: @[ชื่อธุรกิจ] | เปิดทำการทุกวัน 09:00 - 18:00 น.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 [ชื่อธุรกิจ]. สงวนลิขสิทธิ์ทั้งหมด.</p>
+        </div>
+    </footer>
+
+    <!-- Modal แสดงหน้าต่างสั่งซื้อ/ติดต่อด่วนเมื่อกดปุ่ม -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h3>สอบถาม / สั่งซื้อสินค้า</h3>
+            <p id="modalProductDetail">คุณกำลังเลือก: -</p>
+            <form id="orderForm">
+                <div class="form-group">
+                    <label for="custName">ชื่อ-นามสกุล</label>
+                    <input type="text" id="custName" required placeholder="กรอกชื่อของคุณ">
+                </div>
+                <div class="form-group">
+                    <label for="custPhone">เบอร์โทรศัพท์ / Line ID</label>
+                    <input type="text" id="custPhone" required placeholder="กรอกเบอร์โทรติดต่อกลับ">
+                </div>
+                <button type="submit" class="btn btn-primary w-100">ยืนยันการส่งข้อมูล</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
